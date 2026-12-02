@@ -89,6 +89,7 @@ python benchmark.py --ns 12 14 16 18 20 22 --repeats 7
 ## 目前已归档的实验
 
 - **[Mac 首次性能试跑（2026-11-12）](experiments/mac_run_01/README.md)**：保存 6 个规模、每种方法 15 次的原始计时与中位数汇总、运行环境及可预览折线图。该记录属于初步探索，不代表最终性能结论。
+- [匡时一号大规模 CPU 实验（2026-11-29）](experiments/ks1_run_01/README.md)包含 24、28、30、31 比特的实测汇总和复现代码。
 - 小组成员独立复现与讨论：[GitHub Issue #1](https://github.com/Zhenjunxz/quantum-gate-fusion/issues/1)。
 
 ## 4. 文件结构
