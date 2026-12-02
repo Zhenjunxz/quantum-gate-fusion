@@ -1,0 +1,6 @@
+Python 3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]
+NumPy 2.3.5
+Numba 0.65.1
+llvmlite 0.47.0
+280 independent Kronecker checks passed. Smoke tests n=4,6,12,22 with repeats=2 warmup=1 passed. No 28/30/32 benchmark executed here. No upstream clone possible in this runtime.
+Additional n=24 smoke test and plot generation passed.
